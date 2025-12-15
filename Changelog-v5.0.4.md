@@ -7,7 +7,7 @@ Changes since v5.0.3
 
 ### Improvements
 
-- [IBX-9840](https://issues.ibexa.co/browse/IBX-9840): Implemented service fetching content fields from expression and validating if field is within expression ([#1500](https://github.com/ibexa/admin-ui/pull/1500))
+- IBX-9840: Implemented service fetching content fields from expression and validating if field is within expression ([#1500](https://github.com/ibexa/admin-ui/pull/1500))
 - [IBX-10533](https://issues.ibexa.co/browse/IBX-10533): Quick action btn manager for handling & displaying multiple btns ([#1726](https://github.com/ibexa/admin-ui/pull/1726))
 - [IBX-10848](https://issues.ibexa.co/browse/IBX-10848): Changed notifications z-index to cover help center btn ([#1754](https://github.com/ibexa/admin-ui/pull/1754))
 - [IBX-10932](https://issues.ibexa.co/browse/IBX-10932): Changed z-index for notifications modal ([#1764](https://github.com/ibexa/admin-ui/pull/1764))
